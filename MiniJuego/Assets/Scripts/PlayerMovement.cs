@@ -28,8 +28,8 @@ public class PlayerMovement : MonoBehaviour
         movX = Input.GetAxisRaw("Horizontal");
 
         // girar el sprite segun la direccion
-        if (movX > 0) sr.flipX = false;
-        else if (movX < 0) sr.flipX = true;
+        if (movX > 0) sr.flipX = true;
+        else if (movX < 0) sr.flipX = false;
 
         enSuelo = Physics2D.OverlapCircle(checkSuelo.position, radioSuelo, capaSuelo);
 
