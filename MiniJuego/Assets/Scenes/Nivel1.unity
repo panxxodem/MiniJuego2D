@@ -7351,7 +7351,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 3f08dd017cef5304f993a07933047f29, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.4
+  m_Volume: 0.116
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -86589,7 +86589,7 @@ Tilemap:
     m_Data: {fileID: -1203887190, guid: 34a0a0b2d752df043b75530ca3b02be3, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
-    m_RefCount: 7950
+    m_RefCount: 7838
     m_Data:
       e00: 1
       e01: 0
@@ -86775,8 +86775,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4278244351
+  m_fontColor: {r: 1, g: 0.8258382, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -87634,8 +87634,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4278235133
+  m_fontColor: {r: 0.990566, g: 0.68656796, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
